@@ -71,7 +71,7 @@ Found multiple options, please choose one:
 
 When prompted for upload options, choose option 1.
 
-Once the firmware completes loading. Press the EN button to reboot. The display should now show status.
+Once the firmware completes loading. Press the EN button to reboot.
 
 Access your Router's DHCP server to get the IP address of the DCMC2.
 
