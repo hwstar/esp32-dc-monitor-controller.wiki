@@ -19,8 +19,7 @@ ESPHome on your PC.
 
 #### Compiling and Uploading the Firmware ####
 
-There are 2 tact switches on the board which are only accessible with the front cover removed. One is labeled BOOT, and the other is labeled EN. To place the firmware in boot mode, connect the power supply to pins 1 and 2 using the following connection table:
-
+There are 2 tact switches on the board which are only accessible with the front cover removed. One is labeled BOOT, and the other is labeled EN. 
 
 Connect the serial cable to J301 (FTDI black wire is pin 1) using the following connection table:
 
