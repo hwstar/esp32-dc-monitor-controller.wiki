@@ -19,7 +19,34 @@ ESPHome on your PC.
 
 #### Compiling and Uploading the Firmware ####
 
-There are 2 tact switches on the board which are only accessible with the front cover removed. One is labeled BOOT, and the other is labeled EN. To place the firmware in boot mode, connect the power supply to pins 1 and 2 (with pin 1 being the positive connection and pin 2 being the ground connection), and the serial cable to J301 (FTDI black wire is pin 1), power up the board, and then press the EN switch and BOOT switch. While keeping the EN switch depressed, release the BOOT switch. One second later, release the EN switch, then release the BOOT switch. 
+There are 2 tact switches on the board which are only accessible with the front cover removed. One is labeled BOOT, and the other is labeled EN. To place the firmware in boot mode, connect the power supply to pins 1 and 2 using the following connection table:
+
+
+Connect the serial cable to J301 (FTDI black wire is pin 1) using the following connection table:
+
+|PIN| Signal|
+|---|------------------------- |
+| 1 | Ground |
+| 2 | No connection |
+| 3 | No Connection |
+| 4 | RXD referenced to ESP32 |
+| 5 | TXD referenced to ESP32 |
+| 6 | No Connection |
+
+Note: If you are not using an FTDI cable and are instead using a 3.3V serial cable with wire jumpers. Connect RXD from the adapter to pin 5, and TXD from the adapter to pin 4. Connect the ground to pin 1.
+
+Attach the external 10.8-30VDC power supply to the 12 pin pluggable connector. Use the following table to make the connections:
+
+|PIN| Signal|
+|---|------------------------- |
+| 1 | Positive 10.8-30VDC |
+| 2 | Ground |
+
+Caution: Polarity is important!
+
+Pin 1 is the left most pin on the 12 pin pluggable connector with the DCMC2 12 pin header oriented towards you. You can also refer to the label on the plastic case.
+
+Power up the board. Press the EN switch and BOOT switch. While keeping the EN switch depressed, release the BOOT switch. One second later, release the EN switch, then release the BOOT switch. 
 
 The board is now ready to accept firmware upload via the serial cable.
 
