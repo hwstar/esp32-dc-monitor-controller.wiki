@@ -13,8 +13,6 @@ If you haven't already done so, solder the 2 pushbutton switches to the board. T
 Copy the secrets.sample.conf to secrets.conf. Modify secrets.conf to contain your WIFI login and password, and your access passwords for the DCMC2.
 
 If ESPHome isn't already installed on your PC, you'll need to install it before proceeding with the next section.
-The sprinkler firmware requires ESPHome 2023.2.1 or later. Since this is relatively new, a manual installation of
-ESPHome on a personal computer is recommended.
 
 https://esphome.io/guides/installing_esphome.html contains detailed instructions on how to install
 ESPHome on your PC.
@@ -41,7 +39,7 @@ You should then see something like:
 INFO Successfully compiled program.
 Found multiple options, please choose one:
   [1] /dev/ttyUSB0 (FT232R USB UART - FT232R USB UART)
-  [2] Over The Air (esp32-sprinkler.local)
+  [2] Over The Air (esp32-dc-monitor.local)
 
 ```
 
