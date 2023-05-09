@@ -1,6 +1,6 @@
 ### Required Hardware ###
 
-1. SCMC2 controller PCB removed from enclosure.
+1. DCMC2 controller PCB removed from enclosure.
 2. 10.8 to 30VDC power source which can supply 0.5 amps.
 3. FTDI Cable (Or any 3.3V USB serial port adapter)
 
