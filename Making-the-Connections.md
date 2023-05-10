@@ -5,8 +5,9 @@ The DCMC2 has several connectors internally and externally, these are all docume
 
 This connector is used to supply power to the DCMC2, and is where the voltage sense, current shunts, and dry contacts get connected.
 
-The picture below shows the connections to the DCM2 in a typical setup:
+The figure below shows the connections to the DCM2 in a typical setup:
 
+[[https://github.com/hwstar/esp32-dc-monitor-controller/blob/main/assets/Wiring Diagram.png]]
 
 
 
