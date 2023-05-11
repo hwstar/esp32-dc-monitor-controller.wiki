@@ -19,10 +19,11 @@ Warning: The DCMC2 current and voltage sense channels are not isolated from each
 
 The NTC Thermistor Connectors are 3 pin JST XH series connectors. Thermistors have 2 wires. The pinout is:
 
-|Pin|Wire Color|Signal
-|1|Yellow|Thermistor
-|2|Black|Thermistor (Ground)
-|3|Red|3.3V
+|Pin|Wire Color|Signal|
+|---|------------|---------------------------------|
+|1|Yellow|Thermistor|
+|2|Black|Thermistor (Ground)|
+|3|Red|3.3V|
 
 Note: The 3.3V connection is not used for thermistor applications.
 
