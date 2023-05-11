@@ -29,7 +29,7 @@ Note: The 3.3V connection is not used for thermistor applications.
 
 ### Internal I2C Connector
 
-The internal I2C connector is a 4 pin JST XH Series connector. This connector may be used to add any I2C device which doesn't conflict with the INA226 current monitor addresses of 0x40 and 0x41. The modules should be powered from the 3.3V supplied by the connector. The ESP32 could be damaged by I2C devices on external power supplies with pullups to 5 volts.
+The internal I2C connector is a 4 pin JST XH Series connector. This connector may be used to add any I2C device which doesn't conflict with the INA226 current monitor addresses of 0x40 and 0x41. The modules should be powered from the 3.3V supplied by the connector. The ESP32 could be damaged by I2C devices on external power supplies with pullups to 5 volts. The pinout is:
 
 |Pin|Signal|
 |---|-------------------------------------|
@@ -38,3 +38,15 @@ The internal I2C connector is a 4 pin JST XH Series connector. This connector ma
 |3|SCL|
 |4|3.3V|
 
+### Serial Data Connector
+
+The internal serial data connector is a 6 pin berg style strip header. This connector is used to upload initial firmware to the DCMC2. The signal levels on this connector are 3.3V. When programming DCMC2 firmware, be sure to use a 3.3V serial adapter. 5V serial adapters could damage the ESP32. The pinout is:
+
+|Pin|Signal|
+|---|-------------------------------------|
+|1|Ground|
+|2|No Connection|
+|3|No Connection|
+|4|ESP32 TXD (Serial Adapter RXD)|
+|5|ESP32 RXD (Serial Adapter TXD)|
+|6|No Connection|
