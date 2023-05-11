@@ -27,3 +27,14 @@ The NTC Thermistor Connectors are 3 pin JST XH series connectors. Thermistors ha
 
 Note: The 3.3V connection is not used for thermistor applications.
 
+### Internal I2C Connector
+
+The internal I2C connector is a 4 pin JST XH Series connector. This connector may be used to add any I2C device which doesn't conflict with the INA226 current monitor addresses of 0x40 and 0x41. The modules should be powered from the 3.3V supplied by the connector. The ESP32 could be damaged by I2C devices on external power supplies with pullups to 5 volts.
+
+|Pin|Signal|
+|---|-------------------------------------|
+|1|Ground|
+|2|SDA|
+|3|SCL|
+|4|3.3V|
+
