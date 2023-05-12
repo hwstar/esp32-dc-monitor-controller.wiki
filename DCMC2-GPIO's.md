@@ -28,12 +28,10 @@ GPIO21 is the I2C Serial Data pin. This pin should be set as SDA YAML file durin
 GPIO22 is the I2C Serial Clock pin. This pin should be set as SCL YAML file during initialization.  
 
 ### Channel 0 INA226 Alert
-GPIO32 is connected to the INA226 alert pin on channel 0. This could be used to trigger on a specific register value reaching a limit.
-See the INA226 datasheet for details.
+GPIO32 is connected to the INA226 alert pin on channel 0 and a pullup resitor. This could be used to trigger on a specific register value reaching a limit. This pin is active low. See the INA226 datasheet for details.
 
 ### Channel 1 INA226 Alert
-GPIO33 is connected to the INA226 alert pin on channel 1. This could be used to trigger on a specific register value reaching a limit.
-See the INA226 datasheet for details.
+GPIO33 is connected to the INA226 alert pin on channel 1 and a pullup resistor. This could be used to trigger on a specific register value reaching a limit. This pin is active low. See the INA226 datasheet for details.
 
 ### Thermistor on J102
 GPIO34 is connected to the thermistor on J102. This pin should be set as an analog input in the YAML file.
